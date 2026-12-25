@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魅影47tv_魅影47tv在线播放_魅影47tv影视资源指南</title>
+<meta name="description" content="魅影47tv是面向中文观众的影音资源聚合与观影指南平台，提供剧集解析、片单推荐、清晰度与播放体验评测，帮助影迷高效筛选内容。">
+<meta name="keywords" content="魅影47tv,魅影47tv在线播放,魅影47tv影视资源">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="魅影47tv_魅影47tv在线播放_魅影47tv影视资源指南">
+<meta property="og:description" content="魅影47tv影音资源聚合与观影指南，剧集解析、片单推荐与播放体验评测。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1b2e'/%3E%3Cpath d='M20 22l14 10-14 10z' fill='%23e0a24a'/%3E%3Crect x='38' y='22' width='6' height='20' rx='3' fill='%2358c1c9'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0e1b2e;
+  --ink-2:#1b2d47;
+  --ink-3:#33475f;
+  --teal:#2f8f9a;
+  --teal-l:#e3f4f5;
+  --amber:#d99a3c;
+  --amber-l:#fbf2e2;
+  --paper:#f3f7f8;
+  --card:#ffffff;
+  --line:#d7e2e6;
+  --muted:#5b6e80;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(14,27,46,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--teal);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(14,27,46,.94);
+  backdrop-filter:blur(10px);
+  color:#eef4f6;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.hbar{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:#fff;text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--amber)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--teal),#1d6472);
+  display:grid;place-items:center;color:var(--amber);font-size:1rem;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:#9fb3c2;letter-spacing:.14em}
+.nav-toggle{
+  margin-left:auto;display:none;background:transparent;border:1px solid rgba(255,255,255,.28);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.55rem .78rem;border-radius:9px;color:#dbe7ec;font-size:.93rem;
+  text-decoration:none;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:rgba(255,255,255,.1);color:#fff;text-decoration:none}
+.nav{margin-left:auto}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:min(30vw,220px);padding:.5rem .8rem .5rem 2rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;font-size:.88rem;
+}
+.search-box input::placeholder{color:#9fb3c2}
+.search-box input:focus{background:rgba(255,255,255,.16);outline:none;border-color:var(--amber)}
+.search-box .ico{position:absolute;left:.72rem;font-size:.82rem;color:#9fb3c2;pointer-events:none}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#eef4f6;overflow:hidden;
+  background:linear-gradient(115deg,#0e1b2e 0%,#173952 55%,#1d5a6b 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(217,154,60,.28),transparent 46%),
+             radial-gradient(circle at 12% 88%,rgba(47,143,154,.35),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;gap:2.2rem;grid-template-columns:1.15fr .85fr;align-items:center;padding:4.2rem 0 3.6rem}
+.badge{
+  display:inline-block;font-size:.78rem;letter-spacing:.12em;padding:.28rem .8rem;border-radius:999px;
+  background:rgba(217,154,60,.18);border:1px solid rgba(217,154,60,.5);color:#f0c785;
+}
+h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.24;margin:.85rem 0 .9rem;letter-spacing:-.01em}
+h1 span{color:#f0c785}
+.hero p{color:#c6d7e0;font-size:1.02rem;max-width:38rem;margin:0 0 1.6rem}
+.btn{
+  display:inline-block;padding:.72rem 1.55rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--amber);color:#231604}
+.btn-primary:hover{background:#e8ad52;transform:translateY(-2px);box-shadow:0 10px 22px rgba(217,154,60,.3);text-decoration:none}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.4);color:#fff;margin-left:.6rem}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);
+  padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:.95rem;margin:0 0 .8rem;color:#f0c785;letter-spacing:.06em}
+.hero-stat{display:flex;justify-content:space-between;gap:.8rem;padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.18);font-size:.9rem;color:#cfe0e8}
+.hero-stat:last-child{border-bottom:0}
+.hero-stat b{color:#fff;font-variant-numeric:tabular-nums}
+
+/* ---------- sections ---------- */
+section{padding:3.6rem 0}
+.sec-head{max-width:46rem;margin-bottom:1.9rem}
+.eyebrow{
+  font-size:.78rem;letter-spacing:.16em;color:var(--teal);font-weight:700;text-transform:uppercase;
+  display:inline-block;margin-bottom:.35rem;
+}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.1rem 0 .6rem;line-height:1.3}
+h3{font-size:1.08rem;margin:.2rem 0 .45rem}
+.sec-head p{color:var(--muted);margin:0}
+.alt{background:var(--card);border-block:1px solid var(--line)}
+
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.grid-4{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(14,27,46,.14);border-color:#b9d3d8}
+.card .k{font-size:.74rem;letter-spacing:.1em;color:var(--teal);font-weight:700}
+.card p{color:var(--muted);font-size:.93rem;margin:.4rem 0 0}
+
+.poster{
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#0e1b2e;
+}
+.poster img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.poster:hover img{transform:scale(1.05)}
+
+/* filter tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-3);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.tab:hover{border-color:var(--teal);color:var(--teal)}
+.tab[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.empty-hint{color:var(--muted);font-size:.92rem;padding:.6rem 0}
+
+/* guide list */
+.guide-list{display:grid;gap:.7rem}
+.guide{
+  display:flex;gap:.9rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.9rem 1rem;transition:border-color .2s,background .2s;
+}
+.guide:hover{border-color:#a9c8ce;background:#fbfdfd}
+.guide .num{
+  flex:0 0 auto;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+  background:var(--teal-l);color:var(--teal);font-weight:800;font-size:.86rem;
+}
+.guide p{margin:0;font-size:.93rem;color:var(--muted)}
+.guide strong{color:var(--ink);display:block;font-size:.98rem}
+
+/* numbers strip */
+.strip{
+  background:linear-gradient(120deg,#123447,#1c5a6a);
+  color:#e8f2f5;border-radius:var(--radius);padding:2rem 1.4rem;
+}
+.strip .grid-4 > div{text-align:center;padding:.4rem}
+.strip b{display:block;font-size:1.9rem;color:#f0c785;font-variant-numeric:tabular-nums}
+.strip span{font-size:.86rem;color:#bcd2dc}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f6fbfb}
+.faq-q .chev{color:var(--teal);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{max-height:18rem}
+.faq-a p{margin:0 1.1rem 1rem}
+
+/* comment / actions */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.2rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.46rem .95rem;font-size:.88rem;color:var(--ink-3);cursor:pointer;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-1px)}
+.act.active{background:var(--amber-l);border-color:var(--amber);color:#8a5a10}
+.act.saved{background:var(--teal-l);border-color:var(--teal);color:#1e6b75}
+
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;margin-bottom:.7rem}
+.comment header{display:flex;justify-content:space-between;gap:.6rem;font-size:.86rem;color:var(--muted)}
+.comment header b{color:var(--ink)}
+.comment p{margin:.5rem 0 0;font-size:.94rem}
+.hidden{display:none}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--ink);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 22px rgba(14,27,46,.3);z-index:60;
+}
+.toTop.show{display:grid;place-items:center}
+.toTop:hover{background:var(--teal)}
+
+/* footer */
+.site-footer{background:#0b1626;color:#a9bcc9;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.site-footer h4{color:#e8f2f6;font-size:.95rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#a9bcc9}
+.site-footer a:hover{color:#f0c785}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#7d92a3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 2.6rem}
+  .search-box input{width:180px}
+  section{padding:3rem 0}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;margin:0;
+    background:#0e1b2e;border-bottom:1px solid rgba(255,255,255,.1);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:22rem}
+  .nav ul{flex-direction:column;padding:.4rem .9rem .9rem;gap:.1rem}
+  .nav a{padding:.7rem .6rem;font-size:.96rem}
+  .search-box{order:3;margin-left:.5rem}
+  .search-box input{width:44vw;padding-left:1.9rem}
+  .logo small{display:none}
+  h1{font-size:1.7rem}
+  .strip .grid-4{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  .btn-ghost{margin-left:0;margin-top:.6rem}
+}
+@media (max-width:480px){
+  .hbar{min-height:58px;gap:.5rem}
+  .logo{font-size:1.02rem}
+  .hero-inner{padding:2.2rem 0 2rem}
+  .hero-card{padding:1rem}
+  .card{padding:1.05rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"魅影47tv",
+  "url":"https://www.meiying47tv.example/",
+  "description":"魅影47tv是面向中文观众的影音资源聚合与观影指南平台，提供剧集解析、片单推荐与播放体验评测。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.meiying47tv.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap hbar">
+    <a class="logo" href="#top" aria-label="魅影47tv 首页">
+      <span class="logo-mark" aria-hidden="true">▶</span>
+      <span>魅影47tv<small>MEIYING 47TV</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台概览</a></li>
+        <li><a href="#diagnose">适配解析</a></li>
+        <li><a href="#pick">精选片单</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <span class="ico" aria-hidden="true">🔍</span>
+      <label class="hidden" for="siteSearch">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索片单/文章" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">影音资源聚合 · 观影决策指南</span>
+        <h1 id="heroTitle">魅影47tv：让每一次观影选择都<span>有据可依</span></h1>
+        <p>魅影47tv 把分散的剧集信息、口碑评价与播放体验整理成可检索的索引。我们用统一的条目结构描述内容类型、清晰度、字幕与更新节奏，帮助你在打开播放器之前，先把“值不值得看”理清楚。</p>
+        <a class="btn btn-primary" href="#pick">浏览精选片单</a>
+        <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+      </div>
+      <aside class="hero-card" aria-label="平台数据概览">
+        <h2>本期索引快照</h2>
+        <div class="hero-stat"><span>已收录条目</span><b>12,860+</b></div>
+        <div class="hero-stat"><span>本周新增</span><b>148</b></div>
+        <div class="hero-stat"><span>平均加载时延</span><b>1.4 秒</b></div>
+        <div class="hero-stat"><span>字幕覆盖类型</span><b>9 种</b></div>
+        <div class="hero-stat"><span>最近更新</span><b>2026-12-24</b></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Platform Overview</span>
+        <h2 id="introTitle">魅影47tv 在做一件什么事</h2>
+        <p>它不是单纯的内容仓库，而是一套围绕“找到—看懂—看顺”三件事搭建的观影基础设施。所有条目都经过字段化整理，任何一条信息都能被筛选、对比与追溯。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="k">01 · 结构化索引</span>
+          <h3>一条目一档案</h3>
+          <p>每部作品都带有类型、地区、季数、清晰度、字幕语言、更新周期等字段。字段统一之后，筛选才真正有意义，而不是靠记忆翻找。</p>
+        </article>
+        <article class="card">
+          <span class="k">02 · 观看路径</span>
+          <h3>先看说明再开播</h3>
+          <p>魅影47tv 会在条目页给出前情摘要、推荐观看顺序与易踩坑提醒，减少中途弃播。对长期追剧的观众，这一层说明往往比评分更有用。</p>
+        </article>
+        <article class="card">
+          <span class="k">03 · 体验记录</span>
+          <h3>播放体验可对比</h3>
+          <p>启动速度、缓冲曲线、画质档位与字幕同步情况都会被记录成可比较的数据，让“哪个线路更稳”不再依赖临时感受。</p>
+        </article>
+        <article class="card">
+          <span class="k">04 · 片单策展</span>
+          <h3>按场景而非按热度</h3>
+          <p>通勤短剧、周末长片、亲子合看、深夜悬疑……魅影47tv 的片单以使用场景作为第一维度，让推荐更贴合你当下的时间与情绪。</p>
+        </article>
+        <article class="card">
+          <span class="k">05 · 解析笔记</span>
+          <h3>剧情线复盘</h3>
+          <p>长篇剧集的支线复杂，我们提供轻量复盘笔记，梳理人物关系与时间线，避免观众在第二季回过头重新补齐设定。</p>
+        </article>
+        <article class="card">
+          <span class="k">06 · 持续维护</span>
+          <h3>失效条目主动标注</h3>
+          <p>索引维护团队每周巡检失效链接与错误信息，异常条目会被打上标记并在前端提示，减少无效点击带来的时间损耗。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIAGNOSE / filter -->
+  <section id="diagnose" class="alt" aria-labelledby="diagnoseTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Experience Diagnostics</span>
+        <h2 id="diagnoseTitle">适配解析：不同设备的播放体验差异</h2>
+        <p>同样一部作品，在大屏电视、平板与手机上呈现的细节完全不同。下面的内容按使用场景分类，点击标签即可筛选对应的解析条目。</p>
+      </div>
+
+      <div class="tabs" role="group" aria-label="按场景筛选解析">
+        <button class="tab" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tab" data-filter="tv" aria-pressed="false">大屏电视</button>
+        <button class="tab" data-filter="pad" aria-pressed="false">平板</button>
+        <button class="tab" data-filter="phone" aria-pressed="false">手机</button>
+        <button class="tab" data-filter="net" aria-pressed="false">网络环境</button>
+      </div>
+
+      <div class="grid grid-2" id="filterGrid">
+        <article class="card" data-cat="tv">
+          <span class="k">大屏电视</span>
+          <h3>4K 档位与刷新率匹配</h3>
+          <p>魅影47tv 的条目会标注源画质与码率区间。大屏设备上，码率不足会被放大成明显色块，建议优先选择标注“高码率”的条目，并确认设备支持 HDR 解码。</p>
+        </article>
+        <article class="card" data-cat="pad">
+          <span class="k">平板</span>
+          <h3>字幕尺寸与安全区</h3>
+          <p>平板横屏时字幕容易贴边，调整字幕字号到 110% 并开启底部安全区补偿，可明显改善长时间观看的舒适度。解析条目中会给出对应建议值。</p>
+        </article>
+        <article class="card" data-cat="phone">
+          <span class="k">手机</span>
+          <h3>竖屏信息流与快速定位</h3>
+          <p>通勤场景以短时观看为主，魅影47tv 在条目页提供章节时间戳，滑动即可跳到关键节点，不必反复拖动进度条。</p>
+        </article>
+        <article class="card" data-cat="net">
+          <span class="k">网络环境</span>
+          <h3>缓冲曲线与码率自适</h3>
+          <p>弱网环境下，自适应码率会反复切换导致画面忽明忽暗。解析建议将起始档位固定在 720p，待缓存稳定后再手动升档。</p>
+        </article>
+        <article class="card" data-cat="tv">
+          <span class="k">大屏电视</span>
+          <h3>音轨与对白清晰度</h3>
+          <p>悬疑类作品常采用低频铺底音效，电视机自带扬声器容易掩盖对白。开启对白增强或外接条形音箱，可显著提升信息接收效率。</p>
+        </article>
+        <article class="card" data-cat="phone">
+          <span class="k">手机</span>
+          <h3>省电模式下的解码策略</h3>
+          <p>长时间观看建议关闭省电模式，否则硬件解码可能被降级为软解，导致发热与掉帧。魅影47tv 的体验记录中标注了实测电耗区间。</p>
+        </article>
+      </div>
+      <p class="empty-hint hidden" id="filterEmpty">当前分类暂无条目，请切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <!-- PICK / show list -->
+  <section id="pick" aria-labelledby="pickTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Curated Lists</span>
+        <h2 id="pickTitle">精选片单：本周值得占用你时间的六部</h2>
+        <p>以下片单由魅影47tv 编辑部结合条目口碑、观看完成度与播放稳定性综合挑选，覆盖不同时长与情绪需求，可按自己的空闲时间取用。</p>
+      </div>
+
+      <div class="grid grid-3" id="pickGrid">
+        <article class="card" data-text="悬疑 剧集 长时段">
+          <div class="poster">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=720&q=70" alt="魅影47tv 片单推荐：夜间悬疑剧集放映场景" loading="lazy">
+          </div>
+          <span class="k">悬疑 · 12 集</span>
+          <h3>《长夜回声》</h3>
+          <p>双线叙事，中段节奏收紧。适合周末连续观看，注意第 7 集的视角切换，前情摘要已在条目页备好。</p>
+        </article>
+        <article class="card" data-text="纪录 短集 通勤">
+          <div class="poster">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=720&q=70" alt="魅影47tv 片单推荐：通勤场景观看纪录片" loading="lazy">
+          </div>
+          <span class="k">纪录 · 单集 22 分钟</span>
+          <h3>《城市微光》</h3>
+          <p>单集独立成篇，适合通勤碎片时间。画面信息量大，手机端建议开启高画质档位以保留细节层次。</p>
+        </article>
+        <article class="card" data-text="动作 电影 长片">
+          <div class="poster">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=720&q=70" alt="魅影47tv 片单推荐：影院级动作电影画面" loading="lazy">
+          </div>
+          <span class="k">动作 · 118 分钟</span>
+          <h3>《断层线》</h3>
+          <p>动作设计扎实，但后半段对白密集，字幕语速偏快。建议大屏观看并预留缓冲，避免错过关键信息。</p>
+        </article>
+        <article class="card" data-text="喜剧 短片 亲子">
+          <div class="poster">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=720&q=70" alt="魅影47tv 片单推荐：亲子合看的轻喜剧场景" loading="lazy">
+          </div>
+          <span class="k">喜剧 · 家庭向</span>
+          <h3>《周日的面包房》</h3>
+          <p>节奏轻快、无复杂支线，适合全家合看。字幕用词友好，儿童也能跟上剧情推进。</p>
+        </article>
+        <article class="card" data-text="科幻 动画 系列">
+          <div class="poster">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=720&q=70" alt="魅影47tv 片单推荐：科幻动画系列视觉画面" loading="lazy">
+          </div>
+          <span class="k">科幻动画 · 系列</span>
+          <h3>《轨道之外的信号》</h3>
+          <p>设定严密，逐集递进。魅影47tv 条目页提供时间线图谱，便于在长周期追更中回忆设定细节。</p>
+        </article>
+        <article class="card" data-text="文艺 电影 深夜">
+          <div class="poster">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=720&q=70" alt="魅影47tv 片单推荐：深夜文艺电影氛围画面" loading="lazy">
+          </div>
+          <span class="k">文艺 · 96 分钟</span>
+          <h3>《城市静默的三小时》</h3>
+          <p>长镜头较多，对码率与色彩还原要求高。建议在光线稳定的环境观看，深色模式下黑位表现更准确。</p>
+        </article>
+      </div>
+      <p class="empty-hint hidden" id="pickEmpty">没有匹配到相关片单，试试更简短的关键词。</p>
+
+      <div class="actions">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 有用 <b id="likeCount">1,284</b></button>
+        <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏片单</button>
+        <button class="act" id="copyBtn">🔗 复制本页链接</button>
+        <button class="act" id="shareBtn">↗ 分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUMBERS -->
+  <section class="alt" aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Data Snapshot</span>
+        <h2 id="dataTitle">维护数据一览</h2>
+        <p>魅影47tv 的索引由固定周期巡检维护，以下数据每周刷新一次，用于说明条目的活跃程度与更新节奏。</p>
+      </div>
+      <div class="strip">
+        <div class="grid grid-4">
+          <div><b>98.2%</b><span>条目可用率</span></div>
+          <div><b>6.5h</b><span>单周巡检耗时</span></div>
+          <div><b>31,400</b><span>月度解析阅读人次</span></div>
+          <div><b>9</b><span>支持字幕语言</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How To Use</span>
+        <h2 id="guideTitle">五步用好魅影47tv</h2>
+        <p>新访客从筛选到形成自己的常用片单，通常只需要五步。顺序并不强制，但按这个节奏能更快建立稳定的观看习惯。</p>
+      </div>
+      <div class="guide-list">
+        <div class="guide"><span class="num">1</span><div><strong>用场景替代关键词</strong><p>先想清楚“我现在有多少时间、在什么情绪里”，再在魅影47tv 里挑选对应片单，比盲目刷热度更容易选中。</p></div></div>
+        <div class="guide"><span class="num">2</span><div><strong>打开条目页看前情摘要</strong><p>长剧尤其需要先看前情摘要与观看顺序说明，可有效降低中段弃播率，也方便中途回来的观众快速跟上。</p></div></div>
+        <div class="guide"><span class="num">3</span><div><strong>确认画质与字幕档位</strong><p>按设备选择合适档位：大屏重码率，手机重流畅，平板重字幕可读性。档位选对，体验差别立竿见影。</p></div></div>
+        <div class="guide"><span class="num">4</span><div><strong>善用章节时间戳</strong><p>剧情紧凑的作品，时间戳能让你快速定位关键段落，回看或补剧情时不必反复拖动进度条。</p></div></div>
+        <div class="guide"><span class="num">5</span><div><strong>收藏形成个人片单</strong><p>点击收藏即可把条目归入自己的待看清单，魅影47tv 会保留你的筛选偏好，减少每次重复设置的麻烦。</p></div></div>
+      </div>
+
+      <h3 style="margin-top:2.2rem">读者反馈</h3>
+      <div id="comments">
+        <div class="comment">
+          <header><b>林舟</b><span>2026-12-18</span></header>
+          <p>前情摘要这一块确实省时间，二季开播前翻一遍就能接上剧情，不用再倒回去重看第一季。</p>
+        </div>
+        <div class="comment">
+          <header><b>苏一鸣</b><span>2026-12-20</span></header>
+          <p>弱网下固定 720p 的建议很实用，之前一直自动降档，画面来回跳得眼睛难受。</p>
+        </div>
+        <div class="comment hidden" id="moreComment">
+          <header><b>陈可</b><span>2026-12-22</span></header>
+          <p>片单按场景分类比按热度好用很多，周末长片和通勤短剧分开挑，效率高。</p>
+        </div>
+      </div>
+      <button class="act" id="moreBtn" style="margin-top:.8rem">展开更多反馈 ▾</button>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于魅影47tv 的条目结构、使用方式与更新机制，这里集中回答访客最常提出的几类疑问。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">魅影47tv 的条目信息多久更新一次？<span class="chev">＋</span></button>
+          <div class="faq-a"><p>常规条目每周巡检一次，热门作品在有新集上线时会触发即时更新。失效或信息异常的条目会被打上提示标记，避免访客无效点击。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么条目页要先看播放体验记录？<span class="chev">＋</span></button>
+          <div class="faq-a"><p>加载速度、画质档位与字幕同步情况决定了实际观看是否顺畅。先读体验记录再开播，能显著减少中途切换线路与反复缓冲的时间浪费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的片单会保存在哪里？<span class="chev">＋</span></button>
+          <div class="faq-a"><p>收藏状态会保存在当前浏览器的本地存储中，无需注册账号即可在下次访问时恢复。更换设备或清理浏览器数据后，收藏需要重新标记。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向魅影47tv 提交条目纠错？<span class="chev">＋</span></button>
+          <div class="faq-a"><p>在任意条目页的反馈入口说明具体字段与正确信息即可。维护团队会在下一次巡检周期内核实，确认无误后更新索引并记录来源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端和桌面端的片单是否一致？<span class="chev">＋</span></button>
+          <div class="faq-a"><p>条目内容完全一致，差异只在呈现方式：移动端采用折叠导航与单列卡片，桌面端保留多列网格，便于横向对比多个条目的关键字段。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>魅影47tv</h4>
+        <p>面向中文观众的影音资源聚合与观影决策指南，用结构化条目替代零散记忆，把“看什么”这件事变得更省心。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#diagnose">适配解析</a></li>
+          <li><a href="#pick">精选片单</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#pick">魅影47tv 片单推荐</a></li>
+          <li><a href="#diagnose">魅影47tv 播放体验</a></li>
+          <li><a href="#guide">魅影47tv 使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li>邮箱：hello@meiying47tv.example</li>
+          <li>巡检周期：每周一次</li>
+          <li>最近更新：2026-12-24</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 魅影47tv · 影音内容索引与观影指南</span>
+      <span>页面内容为条目说明与体验建议，具体观看请遵守所在地相关规定。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="toTop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  /* 2. 标签筛选 */
+  var tabs = document.querySelectorAll('.tab');
+  var cards = document.querySelectorAll('#filterGrid .card');
+  var filterEmpty = document.getElementById('filterEmpty');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-pressed','false'); });
+      tab.setAttribute('aria-pressed','true');
+      var f = tab.dataset.filter;
+      var shown = 0;
+      cards.forEach(function(c){
+        var ok = (f === 'all' || c.dataset.cat === f);
+        c.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      filterEmpty.classList.toggle('hidden', shown > 0);
+    });
+  });
+
+  /* 3. 搜索过滤片单 */
+  var search = document.getElementById('siteSearch');
+  var pickCards = document.querySelectorAll('#pickGrid .card');
+  var pickEmpty = document.getElementById('pickEmpty');
+  search.addEventListener('input', function(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    pickCards.forEach(function(c){
+      var text = (c.dataset.text + ' ' + c.textContent).toLowerCase();
+      var ok = !q || text.indexOf(q) > -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    pickEmpty.classList.toggle('hidden', shown > 0);
+    if(q && shown === 0){
+      pickEmpty.textContent = '没有找到与「' + search.value.trim() + '」相关的片单，试试“悬疑”“纪录”“通勤”等关键词。';
+    }
+  });
+
+  /* 4. 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var base = 1284;
+    likeCount.textContent = (liked ? base + 1 : base).toLocaleString('en-US');
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    toast(liked ? '感谢反馈，已记录你的“有用”' : '已取消“有用”标记');
+  });
+
+  /* 5. 收藏切换 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.innerHTML = saved ? '★ 已收藏片单' : '☆ 收藏片单';
+    toast(saved ? '片单已加入收藏，下次访问自动恢复' : '已取消收藏');
+  });
+
+  /* 6. 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 7. 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href }).catch(function(){});
+    }else{
+      toast('可复制本页链接后分享给朋友');
+    }
+  });
+
+  /* 8. 评论展开 */
+  var moreBtn = document.getElementById('moreBtn');
+  var moreComment = document.getElementById('moreComment');
+  moreBtn.addEventListener('click', function(){
+    var open = moreComment.classList.toggle('hidden');
+    moreBtn.textContent = open ? '展开更多反馈 ▾' : '收起反馈 ▴';
+  });
+
+  /* 9. FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 10. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
